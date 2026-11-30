@@ -1,2 +1,5 @@
-# kidney-ct-classification-benchmark
-A reproducible benchmark comparing a compact CNN and EfficientNetB2 for four-class kidney disease classification from CT images.
+Kidney CT Classification Benchmark
+This repository contains the code to reproduce the results in our paper.
+Setup: pip install -r requirements.txt
+Run: python train.py
+Requirements: See requirements.txt.
